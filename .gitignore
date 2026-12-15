@@ -1,0 +1,8 @@
+primekg-gpu
+build/
+*.o
+data/*.tab
+data/*.csv
+data/*.bin
+data/*.json
+results/*.json
